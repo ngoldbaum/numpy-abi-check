@@ -1,0 +1,12 @@
+option(
+  'python',
+  type: 'string',
+  value: 'python3',
+  description: 'Python interpreter whose headers and installed numpy to check',
+)
+option(
+  'npy_target_version',
+  type: 'string',
+  value: 'NPY_2_5_API_VERSION',
+  description: 'NPY_TARGET_VERSION macro value used when compiling the layout tables',
+)
